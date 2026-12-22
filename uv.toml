@@ -1,0 +1,6 @@
+exclude-newer = "7 days"
+exclude-newer-package = { certifi = "0 days" }
+required-version = ">=0.13.4"
+
+[pip]
+exclude-newer-package = { certifi = "7 days" }

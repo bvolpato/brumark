@@ -1,0 +1,7 @@
+Task: {task_description}
+
+Expected output:
+{expected}
+
+Actual response:
+{response}

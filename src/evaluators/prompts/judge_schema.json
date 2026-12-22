@@ -1,0 +1,31 @@
+{
+  "name": "writing_evaluation",
+  "strict": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "accuracy": {
+        "type": "integer",
+        "description": "How correctly the response addresses the task and whether content is factually correct (0-10)"
+      },
+      "completeness": {
+        "type": "integer",
+        "description": "Whether the response includes all required elements (0-10)"
+      },
+      "grammar": {
+        "type": "integer",
+        "description": "Whether the writing is grammatically correct and stylistically appropriate (0-10)"
+      },
+      "formatting": {
+        "type": "integer",
+        "description": "Whether the response follows the requested format (0-10)"
+      },
+      "reasoning": {
+        "type": "string",
+        "description": "Brief explanation of the scores"
+      }
+    },
+    "required": ["accuracy", "completeness", "grammar", "formatting", "reasoning"],
+    "additionalProperties": false
+  }
+}

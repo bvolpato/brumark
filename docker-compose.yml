@@ -1,0 +1,12 @@
+services:
+  brumark:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    volumes:
+      - ${BRUMARK_RESULTS_DIR:-~/.brumark/results}:/app/benchmark_results
+    environment:
+      - PYTHONUNBUFFERED=1
+      - BRUMARK_RESULTS_DIR=/app/benchmark_results

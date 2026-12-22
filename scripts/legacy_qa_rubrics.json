@@ -1,0 +1,384 @@
+{
+  "Staff XXL Saga Compensation Reconciliation": {
+    "problem_content_hash": "0436c22e5fc05017f803eb32434eaa148fa4fd18a493c82e4d09597cd27c7f07",
+    "expected": [
+      "epoch=20;started=8;reserved=5;charged=0;shipped=0;complete=0;failed=3;cancelled=1;charges=50;refunds=1;reserves=10;releases=5;shipments=0;accepted=59;rejected=391",
+      "epoch=21;started=6;reserved=8;charged=1;shipped=0;complete=0;failed=3;cancelled=2;charges=190;refunds=0;reserves=12;releases=3;shipments=0;accepted=65;rejected=385",
+      "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=120;refunds=1;reserves=7;releases=2;shipments=1;accepted=56;rejected=394"
+    ],
+    "alternatives": [
+      [
+        "epoch=20;started=8;reserved=5;charged=0;shipped=0;complete=0;failed=3;cancelled=1;charges=1;refunds=1;reserves=10;releases=5;shipments=0;accepted=59;rejected=391",
+        "epoch=20;started=8;reserved=5;charged=0;shipped=0;complete=0;failed=3;cancelled=1;charges=1;refunds=1;reserves=10;releases=4;shipments=0;accepted=59;rejected=391"
+      ],
+      [
+        "epoch=21;started=6;reserved=8;charged=1;shipped=0;complete=0;failed=3;cancelled=2;charges=1;refunds=0;reserves=12;releases=3;shipments=0;accepted=65;rejected=385"
+      ],
+      [
+        "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=2;refunds=1;reserves=7;releases=2;shipments=1;accepted=56;rejected=394",
+        "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=2;refunds=1;reserves=7;releases=1;shipments=1;accepted=56;rejected=394",
+        "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=2;refunds=0;reserves=7;releases=2;shipments=1;accepted=56;rejected=394",
+        "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=2;refunds=0;reserves=7;releases=1;shipments=1;accepted=56;rejected=394"
+      ]
+    ],
+    "reason": "The original prompt described charges as both an amount and a count. The prompt did not say whether compensation depended on the current state or on the order history.",
+    "additional_sources": [
+      {
+        "problem_content_hash": "ef8e92be170dca2aef1a3f5152fe7229045b568092e2d060e2862e42d8e26832",
+        "alternatives": [
+          [
+            "epoch=20;started=8;reserved=5;charged=0;shipped=0;complete=0;failed=3;cancelled=1;charges=50;refunds=1;reserves=10;releases=4;shipments=0;accepted=59;rejected=391"
+          ],
+          [],
+          [
+            "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=120;refunds=1;reserves=7;releases=1;shipments=1;accepted=56;rejected=394",
+            "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=120;refunds=0;reserves=7;releases=2;shipments=1;accepted=56;rejected=394",
+            "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=120;refunds=0;reserves=7;releases=1;shipments=1;accepted=56;rejected=394"
+          ]
+        ]
+      },
+      {
+        "problem_content_hash": "2a1161fb5ecb3d2b840bbefdc360320054e44245d7f19436f472d3a30fefffed",
+        "alternatives": [
+          [
+            "epoch=20;started=8;reserved=5;charged=0;shipped=0;complete=0;failed=3;cancelled=1;charges=1;refunds=1;reserves=10;releases=5;shipments=0;accepted=59;rejected=391",
+            "epoch=20;started=8;reserved=5;charged=0;shipped=0;complete=0;failed=3;cancelled=1;charges=1;refunds=1;reserves=10;releases=4;shipments=0;accepted=59;rejected=391"
+          ],
+          [
+            "epoch=21;started=6;reserved=8;charged=1;shipped=0;complete=0;failed=3;cancelled=2;charges=1;refunds=0;reserves=12;releases=3;shipments=0;accepted=65;rejected=385"
+          ],
+          [
+            "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=2;refunds=1;reserves=7;releases=2;shipments=1;accepted=56;rejected=394",
+            "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=2;refunds=1;reserves=7;releases=1;shipments=1;accepted=56;rejected=394",
+            "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=2;refunds=0;reserves=7;releases=2;shipments=1;accepted=56;rejected=394",
+            "epoch=11;started=10;reserved=4;charged=1;shipped=0;complete=0;failed=3;cancelled=1;charges=2;refunds=0;reserves=7;releases=1;shipments=1;accepted=56;rejected=394"
+          ]
+        ]
+      }
+    ]
+  },
+  "Staff XXL Online Migration State Reconciliation": {
+    "problem_content_hash": "c9934a781d1494ec656049b42277b9774af8baba157304809e9ce4112649486f",
+    "expected": [
+      "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=161;rejected=269",
+      "mode=dual;epoch=24;mismatches=4;source_checksum=691892;target_checksum=696098;source_deleted=4;target_deleted=4;accepted=176;rejected=254",
+      "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=181;rejected=249"
+    ],
+    "alternatives": [
+      [
+        "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=162;rejected=268",
+        "mode=dual;epoch=8;mismatches=3;source_checksum=699018;target_checksum=697902;source_deleted=6;target_deleted=6;accepted=161;rejected=269",
+        "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=185;rejected=245",
+        "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=173;rejected=257",
+        "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=161;rejected=269",
+        "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=197;rejected=233",
+        "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=185;rejected=245",
+        "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=173;rejected=257",
+        "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=197;rejected=233"
+      ],
+      [
+        "mode=dual;epoch=24;mismatches=4;source_checksum=676340;target_checksum=680546;source_deleted=4;target_deleted=4;accepted=184;rejected=246",
+        "mode=dual;epoch=24;mismatches=4;source_checksum=658159;target_checksum=662365;source_deleted=4;target_deleted=4;accepted=176;rejected=254",
+        "mode=dual;epoch=24;mismatches=4;source_checksum=691892;target_checksum=696098;source_deleted=4;target_deleted=4;accepted=194;rejected=236",
+        "mode=dual;epoch=24;mismatches=4;source_checksum=549932;target_checksum=554138;source_deleted=3;target_deleted=3;accepted=193;rejected=237",
+        "mode=dual;epoch=24;mismatches=4;source_checksum=1371892;target_checksum=1376098;source_deleted=11;target_deleted=11;accepted=176;rejected=254",
+        "mode=dual;epoch=24;mismatches=4;source_checksum=549932;target_checksum=554138;source_deleted=3;target_deleted=3;accepted=211;rejected=219",
+        "mode=dual;epoch=24;mismatches=4;source_checksum=1371892;target_checksum=1376098;source_deleted=11;target_deleted=11;accepted=194;rejected=236",
+        "mode=dual;epoch=24;mismatches=4;source_checksum=1229932;target_checksum=1234138;source_deleted=10;target_deleted=10;accepted=193;rejected=237",
+        "mode=dual;epoch=24;mismatches=4;source_checksum=1229932;target_checksum=1234138;source_deleted=10;target_deleted=10;accepted=211;rejected=219"
+      ],
+      [
+        "mode=dual;epoch=16;mismatches=4;source_checksum=898427;target_checksum=901537;source_deleted=9;target_deleted=9;accepted=186;rejected=244",
+        "mode=dual;epoch=16;mismatches=4;source_checksum=874290;target_checksum=877400;source_deleted=8;target_deleted=8;accepted=181;rejected=249",
+        "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=198;rejected=232",
+        "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=197;rejected=233",
+        "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=181;rejected=249",
+        "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=214;rejected=216",
+        "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=198;rejected=232",
+        "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=197;rejected=233",
+        "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=214;rejected=216"
+      ]
+    ],
+    "reason": "The original prompt did not define whether a skipped backfill consumes an ID. The prompt also did not define whether delete clears the value, whether write clears the deleted flag, or whether a cutover or rollback that changes nothing is valid.",
+    "additional_sources": [
+      {
+        "problem_content_hash": "f1ce76fddda76aa24b941e893e2e5a346a51589c5a4e79162b25df4cc941f443",
+        "alternatives": [
+          [
+            "mode=dual;epoch=8;mismatches=3;source_checksum=699018;target_checksum=697902;source_deleted=6;target_deleted=6;accepted=161;rejected=269",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=185;rejected=245",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=173;rejected=257",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=161;rejected=269",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=197;rejected=233",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=185;rejected=245",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=173;rejected=257",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=197;rejected=233"
+          ],
+          [
+            "mode=dual;epoch=24;mismatches=4;source_checksum=658159;target_checksum=662365;source_deleted=4;target_deleted=4;accepted=176;rejected=254",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=691892;target_checksum=696098;source_deleted=4;target_deleted=4;accepted=194;rejected=236",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=549932;target_checksum=554138;source_deleted=3;target_deleted=3;accepted=193;rejected=237",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=1371892;target_checksum=1376098;source_deleted=11;target_deleted=11;accepted=176;rejected=254",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=549932;target_checksum=554138;source_deleted=3;target_deleted=3;accepted=211;rejected=219",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=1371892;target_checksum=1376098;source_deleted=11;target_deleted=11;accepted=194;rejected=236",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=1229932;target_checksum=1234138;source_deleted=10;target_deleted=10;accepted=193;rejected=237",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=1229932;target_checksum=1234138;source_deleted=10;target_deleted=10;accepted=211;rejected=219"
+          ],
+          [
+            "mode=dual;epoch=16;mismatches=4;source_checksum=874290;target_checksum=877400;source_deleted=8;target_deleted=8;accepted=181;rejected=249",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=198;rejected=232",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=197;rejected=233",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=181;rejected=249",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=214;rejected=216",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=198;rejected=232",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=197;rejected=233",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=214;rejected=216"
+          ]
+        ]
+      },
+      {
+        "problem_content_hash": "70748f676db6fae4c8a5ec68231d3b5ca72dc85503182b3a9cd1fa9a63defcb3",
+        "alternatives": [
+          [
+            "mode=dual;epoch=8;mismatches=3;source_checksum=699018;target_checksum=697902;source_deleted=6;target_deleted=6;accepted=161;rejected=269",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=185;rejected=245",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=173;rejected=257",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=161;rejected=269",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=720528;target_checksum=719412;source_deleted=6;target_deleted=6;accepted=197;rejected=233",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=185;rejected=245",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=173;rejected=257",
+            "mode=dual;epoch=8;mismatches=3;source_checksum=1380528;target_checksum=1379412;source_deleted=12;target_deleted=12;accepted=197;rejected=233"
+          ],
+          [
+            "mode=dual;epoch=24;mismatches=4;source_checksum=658159;target_checksum=662365;source_deleted=4;target_deleted=4;accepted=176;rejected=254",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=691892;target_checksum=696098;source_deleted=4;target_deleted=4;accepted=194;rejected=236",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=549932;target_checksum=554138;source_deleted=3;target_deleted=3;accepted=193;rejected=237",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=1371892;target_checksum=1376098;source_deleted=11;target_deleted=11;accepted=176;rejected=254",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=549932;target_checksum=554138;source_deleted=3;target_deleted=3;accepted=211;rejected=219",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=1371892;target_checksum=1376098;source_deleted=11;target_deleted=11;accepted=194;rejected=236",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=1229932;target_checksum=1234138;source_deleted=10;target_deleted=10;accepted=193;rejected=237",
+            "mode=dual;epoch=24;mismatches=4;source_checksum=1229932;target_checksum=1234138;source_deleted=10;target_deleted=10;accepted=211;rejected=219"
+          ],
+          [
+            "mode=dual;epoch=16;mismatches=4;source_checksum=874290;target_checksum=877400;source_deleted=8;target_deleted=8;accepted=181;rejected=249",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=198;rejected=232",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=197;rejected=233",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=181;rejected=249",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=887868;target_checksum=890978;source_deleted=8;target_deleted=8;accepted=214;rejected=216",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=198;rejected=232",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=197;rejected=233",
+            "mode=dual;epoch=16;mismatches=4;source_checksum=1687868;target_checksum=1690978;source_deleted=15;target_deleted=15;accepted=214;rejected=216"
+          ]
+        ]
+      }
+    ]
+  },
+  "Staff XXL Two-Phase Commit Reconciliation": {
+    "problem_content_hash": "9c81be8900c4ce6da7584d86eb9db179fa4f8fe555adad51191629d59739a630",
+    "expected": [
+      "A=520;B=320;C=610;D=420;E=620;F=550;epoch=32;committed=0;aborted=4;fenced=91;pending=5;accepted=105",
+      "A=540;B=470;C=590;D=320;E=580;F=640;epoch=36;committed=0;aborted=9;fenced=76;pending=9;accepted=105",
+      "A=700;B=540;C=600;D=520;E=520;F=410;epoch=31;committed=0;aborted=7;fenced=78;pending=1;accepted=96"
+    ],
+    "alternatives": [
+      [
+        "A=520;B=320;C=610;D=420;E=620;F=550;epoch=32;committed=0;aborted=4;fenced=91;pending=5;accepted=128"
+      ],
+      [
+        "A=540;B=470;C=590;D=320;E=580;F=640;epoch=36;committed=0;aborted=9;fenced=76;pending=9;accepted=132"
+      ],
+      [
+        "A=700;B=540;C=600;D=520;E=520;F=410;epoch=31;committed=0;aborted=7;fenced=78;pending=1;accepted=119"
+      ]
+    ],
+    "reason": "The original prompt did not define whether accepted includes epoch changes."
+  },
+  "Expert XL Automaton Counting A": {
+    "problem_content_hash": "172b1421e743b62e8725defc51a75e680be663c7460b90c675728ed844d62aea",
+    "expected": [
+      "85506007269731",
+      "1121457703589",
+      "6687178436899"
+    ],
+    "alternatives": [
+      [
+        "10**27064*(10**17+1)*(10**1802+10**901+1)//(10**3604+10**2703+10**1802-(10**1768+10**884+1)*(10**34+10**17+1)*(10**901+1))%10**17",
+        "[x^28 y^31] (1+y)(1-x^3y^3)/(1-x^3y^3-xy(1-x^2y^2)(1+x+x^2)(1+y+y^2))",
+        "⌊2^143484*(2^4422+1)*(2^8976+2^4488+1)/(2^17952+2^13464+2^8976-(2^4488+1)*(2^132+2^66+1)*(2^8844+2^4422+1))⌋ mod 2^66"
+      ],
+      [
+        "⌊2^152592*(2^8910+2^4488+1)/(2^13530-2^8976-2^8910-(2^132+2^66+1)*(2^4488+1))⌋ mod 2^66",
+        "[x^31](M^63 v)_6, M=[[0,1,x,0,0,0,0,0],[0,0,x,0,0,0,0,0],[0,0,0,x,0,1,0,0],[0,0,0,0,x,1,0,0],[0,0,0,0,0,1,0,0],[0,1,0,0,0,0,x,0],[0,0,0,x,0,0,0,1],[0,1,0,0,0,0,0,0]], v=(1,0,1,1,1,1,0,1)^T"
+      ],
+      [
+        "Σ(k=19..34) binom(k−1,34−k)·binom(k−2,36−k)"
+      ]
+    ],
+    "reason": "The original prompt requested an exact count without requiring a decimal numeral."
+  },
+  "Expert XL Automaton Counting B": {
+    "problem_content_hash": "6b2f4bea2c83d054c753b0809c1cd6ce7037949cdabf0c41a9eed73ba81b8c91",
+    "expected": [
+      "2809989524317697",
+      "19006499895442",
+      "117294662135860"
+    ],
+    "alternatives": [
+      [
+        "[x^31 y^34] (1+y)(1+xy+x^2y^2)/(1-(1+xy)((x+x^2+x^3)(y+y^2+y^3)-xy))",
+        "[x^34 y^31] (1+x)(1+xy+x^2y^2)/(1+xy+x^2y^2-xy(1+xy)(1+x+x^2)(1+y+y^2))",
+        "⌊10^25344(10^330+1)(10^2244−1)/(10^3740−10^1496−(10^836+10^418+1)(10^660+10^330+1)(10^1496−1))⌋ mod 10^22",
+        "⌊10^141650*(10^4000+1)*(10^8100+10^4050+1)/(10^16200-(10^4050+1)*(10^8000*(10^50+1)+(10^100+10^50+1)*(10^4000+1)))⌋ mod 10^50",
+        "[x^31 y^36] ((y+y²+y³)(x+x²+x³)(y²+y³)(1+xy))/(1-((x+x²+x³)(y+y²+y³)-xy)(1+xy))"
+      ],
+      [
+        "⌊10^149850*(10^8050+10^4050+1)/(10^12200-10^8050*(10^50+1)-(10^100+10^50+1)*(10^4050+1))⌋ mod 10^50",
+        "[x^34 y^37] (y+y²+xy³)/(1-y(x²+x³)-y²(x+x²+x³)-xy³(x+x²+x³))"
+      ],
+      [
+        "Σ(r=21..37) binom(r-2,39-r) binom(r-1,37-r)"
+      ]
+    ],
+    "reason": "The original prompt requested an exact count without requiring a decimal numeral."
+  },
+  "Staff XXL Replicated Log Reconciliation": {
+    "problem_content_hash": "d3b384c25a4a9fc47525985f493872967d0004719225f7aa27bc4673e610594b",
+    "expected": [
+      "term=29;leader=B;commit=5;committed_checksum=10355;A=12/67903,B=19/15995,C=11/58243,D=20/47349,E=0/0;accepted=159;rejected=261",
+      "term=23;leader=C;commit=6;committed_checksum=22234;A=0/0,B=1/605,C=15/54826,D=3/5198,E=3/5198;accepted=169;rejected=251",
+      "term=18;leader=B;commit=14;committed_checksum=99135;A=22/26544,B=17/40111,C=10/54319,D=3/6951,E=9/43177;accepted=155;rejected=265"
+    ],
+    "alternatives": [
+      [
+        "term=29;leader=B;commit=5;committed_checksum=10355;A=12/67903,B=19/15995,C=11/58243,D=20/47349,E=0/0;accepted=164;rejected=256",
+        "term=29;leader=B;commit=13;committed_checksum=2927;A=12/70954,B=2/2927,C=11/61294,D=13/81588,E=0/0;accepted=170;rejected=250",
+        "term=29;leader=B;commit=13;committed_checksum=41298;A=12/70954,B=8/41298,C=11/61294,D=13/81588,E=0/0;accepted=178;rejected=242"
+      ],
+      [
+        "term=23;leader=C;commit=6;committed_checksum=22234;A=0/0,B=1/605,C=15/54826,D=3/5198,E=3/5198;accepted=176;rejected=244",
+        "term=23;leader=C;commit=6;committed_checksum=22234;A=0/0,B=1/605,C=15/54826,D=3/5198,E=3/5198;accepted=181;rejected=239",
+        "term=23;leader=C;commit=6;committed_checksum=22234;A=0/0,B=1/605,C=15/54826,D=3/5198,E=3/5198;accepted=190;rejected=230"
+      ],
+      [
+        "term=18;leader=B;commit=14;committed_checksum=99135;A=22/26544,B=17/40111,C=10/54319,D=3/6951,E=9/43177;accepted=159;rejected=261",
+        "term=18;leader=B;commit=14;committed_checksum=99135;A=22/26544,B=17/40111,C=10/54319,D=3/6951,E=9/43177;accepted=166;rejected=254",
+        "term=18;leader=B;commit=14;committed_checksum=99135;A=22/26544,B=17/40111,C=10/54319,D=3/6951,E=9/43177;accepted=176;rejected=244"
+      ]
+    ],
+    "reason": "The prompt did not define out-of-range truncate, below-commit truncate, or non-advancing commit validity.",
+    "additional_sources": [
+      {
+        "problem_content_hash": "4ae149aa6f2c2d9417476eb7ce69da1c83f1c022959bad635734b868d0450616",
+        "alternatives": [
+          [
+            "term=29;leader=B;commit=5;committed_checksum=10355;A=12/67903,B=19/15995,C=11/58243,D=20/47349,E=0/0;accepted=164;rejected=256",
+            "term=29;leader=B;commit=13;committed_checksum=2927;A=12/70954,B=2/2927,C=11/61294,D=13/81588,E=0/0;accepted=170;rejected=250",
+            "term=29;leader=B;commit=13;committed_checksum=41298;A=12/70954,B=8/41298,C=11/61294,D=13/81588,E=0/0;accepted=178;rejected=242"
+          ],
+          [
+            "term=23;leader=C;commit=6;committed_checksum=22234;A=0/0,B=1/605,C=15/54826,D=3/5198,E=3/5198;accepted=176;rejected=244",
+            "term=23;leader=C;commit=6;committed_checksum=22234;A=0/0,B=1/605,C=15/54826,D=3/5198,E=3/5198;accepted=181;rejected=239",
+            "term=23;leader=C;commit=6;committed_checksum=22234;A=0/0,B=1/605,C=15/54826,D=3/5198,E=3/5198;accepted=190;rejected=230"
+          ],
+          [
+            "term=18;leader=B;commit=14;committed_checksum=99135;A=22/26544,B=17/40111,C=10/54319,D=3/6951,E=9/43177;accepted=159;rejected=261",
+            "term=18;leader=B;commit=14;committed_checksum=99135;A=22/26544,B=17/40111,C=10/54319,D=3/6951,E=9/43177;accepted=166;rejected=254",
+            "term=18;leader=B;commit=14;committed_checksum=99135;A=22/26544,B=17/40111,C=10/54319,D=3/6951,E=9/43177;accepted=176;rejected=244"
+          ]
+        ]
+      }
+    ]
+  },
+  "Staff XXL Incident Lifecycle Reconciliation": {
+    "problem_content_hash": "548107f726791af2e192027859c68bd6936b7a284a53d5fab0c2ae131c6f5c18",
+    "expected": [
+      "epoch=32;open=27;acked=2;resolved=2;merged=2;severity=71;pages=34;accepted=62",
+      "epoch=29;open=32;acked=3;resolved=3;merged=1;severity=88;pages=41;accepted=64",
+      "epoch=40;open=31;acked=3;resolved=1;merged=2;severity=94;pages=41;accepted=62"
+    ],
+    "alternatives": [
+      [
+        "epoch=32;open=27;acked=2;resolved=2;merged=2;severity=71;pages=0;accepted=62",
+        "epoch=32;open=11;acked=0;resolved=15;merged=7;severity=61;pages=45;accepted=102",
+        "epoch=32;open=11;acked=0;resolved=15;merged=7;severity=61;pages=6;accepted=102"
+      ],
+      [
+        "epoch=29;open=32;acked=3;resolved=3;merged=1;severity=88;pages=1;accepted=64",
+        "epoch=29;open=12;acked=4;resolved=19;merged=4;severity=76;pages=52;accepted=105",
+        "epoch=29;open=12;acked=4;resolved=19;merged=4;severity=76;pages=5;accepted=105",
+        "epoch=29;open=13;acked=4;resolved=19;merged=3;severity=77;pages=5;accepted=104"
+      ],
+      [
+        "epoch=40;open=31;acked=3;resolved=1;merged=2;severity=94;pages=1;accepted=62",
+        "epoch=40;open=7;acked=4;resolved=14;merged=12;severity=68;pages=58;accepted=107",
+        "epoch=40;open=7;acked=4;resolved=14;merged=12;severity=68;pages=5;accepted=107",
+        "epoch=40;open=7;acked=4;resolved=14;merged=12;severity=68;pages=5;accepted=106"
+      ]
+    ],
+    "reason": "The prompt did not define initial page counts or require event generations to match the current generation. It also said two incidents without saying whether a merge could name the same incident twice.",
+    "additional_sources": [
+      {
+        "problem_content_hash": "bd712a2de00e4744db8dc4d78c61625d0da7894512476621ba5e67d93616cb45",
+        "alternatives": [
+          [
+            "epoch=32;open=27;acked=2;resolved=2;merged=2;severity=71;pages=0;accepted=62",
+            "epoch=32;open=11;acked=0;resolved=15;merged=7;severity=61;pages=45;accepted=102",
+            "epoch=32;open=11;acked=0;resolved=15;merged=7;severity=61;pages=6;accepted=102"
+          ],
+          [
+            "epoch=29;open=32;acked=3;resolved=3;merged=1;severity=88;pages=1;accepted=64",
+            "epoch=29;open=12;acked=4;resolved=19;merged=4;severity=76;pages=52;accepted=105",
+            "epoch=29;open=12;acked=4;resolved=19;merged=4;severity=76;pages=5;accepted=105",
+            "epoch=29;open=13;acked=4;resolved=19;merged=3;severity=77;pages=5;accepted=104"
+          ],
+          [
+            "epoch=40;open=31;acked=3;resolved=1;merged=2;severity=94;pages=1;accepted=62",
+            "epoch=40;open=7;acked=4;resolved=14;merged=12;severity=68;pages=58;accepted=107",
+            "epoch=40;open=7;acked=4;resolved=14;merged=12;severity=68;pages=5;accepted=107",
+            "epoch=40;open=7;acked=4;resolved=14;merged=12;severity=68;pages=5;accepted=106"
+          ]
+        ]
+      }
+    ]
+  },
+  "Staff XXL Zonal Autoscaling Reconciliation": {
+    "problem_content_hash": "dc90c330abdf07f06fba7aedaffc17277717dcaf1f9f00dbcdafb0e9a7b254fb",
+    "expected": [
+      "A=15/1/2/15,B=13/7/15/29,C=19/4/3/20;epoch=13;now=129;deficit=9;accepted=137;rejected=266",
+      "A=13/13/25/17,B=8/8/13/8,C=7/2/4/25;epoch=20;now=122;deficit=19;accepted=142;rejected=269",
+      "A=0/0/24/17,B=22/14/16/26,C=9/0/24/19;epoch=19;now=130;deficit=50;accepted=144;rejected=252"
+    ],
+    "alternatives": [
+      [
+        "A=15/1/2/15,B=13/7/15/29,C=19/4/3/20;epoch=13;now=129;deficit=9;accepted=134;rejected=269",
+        "A=15/1/2/15,B=13/7/15/29,C=19/4/3/20;epoch=13;now=129;deficit=9;accepted=135;rejected=268",
+        "A=15/1/2/15,B=13/7/15/29,C=17/4/3/20;epoch=13;now=129;deficit=9;accepted=139;rejected=264",
+        "A=15/1/2/15,B=13/7/15/29,C=7/4/3/11;epoch=13;now=129;deficit=9;accepted=136;rejected=267",
+        "A=15/0/2/15,B=13/0/15/29,C=19/0/3/20;epoch=13;now=129;deficit=20;accepted=174;rejected=229",
+        "A=15/0/2/15,B=13/0/15/29,C=19/0/3/20;epoch=13;now=129;deficit=20;accepted=171;rejected=232",
+        "A=15/0/2/15,B=13/0/15/29,C=19/0/3/20;epoch=13;now=129;deficit=20;accepted=172;rejected=231",
+        "A=15/0/2/15,B=13/0/15/29,C=17/0/3/20;epoch=13;now=129;deficit=20;accepted=176;rejected=227",
+        "A=15/0/2/15,B=13/0/15/29,C=7/0/3/11;epoch=13;now=129;deficit=20;accepted=173;rejected=230"
+      ],
+      [
+        "A=13/13/25/17,B=8/8/13/8,C=7/2/4/25;epoch=20;now=122;deficit=19;accepted=139;rejected=272",
+        "A=13/13/25/17,B=8/8/13/8,C=7/2/4/25;epoch=20;now=122;deficit=19;accepted=143;rejected=268",
+        "A=13/13/25/17,B=8/8/13/8,C=7/2/4/25;epoch=20;now=122;deficit=19;accepted=140;rejected=271",
+        "A=13/13/25/17,B=8/0/13/8,C=7/0/4/22;epoch=20;now=122;deficit=29;accepted=178;rejected=233",
+        "A=13/13/25/17,B=8/0/13/8,C=16/16/4/22;epoch=20;now=122;deficit=25;accepted=175;rejected=236",
+        "A=13/13/25/17,B=8/0/13/8,C=7/0/4/22;epoch=20;now=122;deficit=29;accepted=179;rejected=232",
+        "A=13/13/25/17,B=8/0/13/8,C=16/16/4/22;epoch=20;now=122;deficit=25;accepted=176;rejected=235"
+      ],
+      [
+        "A=0/0/24/17,B=24/14/16/26,C=18/0/24/19;epoch=19;now=130;deficit=50;accepted=142;rejected=254",
+        "A=0/0/24/17,B=22/14/16/26,C=9/0/24/19;epoch=19;now=130;deficit=50;accepted=141;rejected=255",
+        "A=0/0/24/17,B=24/14/16/26,C=12/0/24/19;epoch=19;now=130;deficit=50;accepted=139;rejected=257",
+        "A=0/0/24/17,B=22/14/16/26,C=9/0/24/19;epoch=19;now=130;deficit=50;accepted=181;rejected=215",
+        "A=0/0/24/17,B=24/14/16/26,C=18/0/24/19;epoch=19;now=130;deficit=50;accepted=181;rejected=215",
+        "A=0/0/24/17,B=22/14/16/26,C=9/0/24/19;epoch=19;now=130;deficit=50;accepted=180;rejected=216",
+        "A=0/0/24/17,B=24/14/16/26,C=12/0/24/19;epoch=19;now=130;deficit=50;accepted=180;rejected=216"
+      ]
+    ],
+    "reason": "The original prompt did not define whether a `fail` above ready is invalid or drains ready to zero. The prompt also did not define whether an accepted `scale` advances the clock, which earlier time a `scale` is compared with, or whether a cooldown has expired at exactly its end time."
+  }
+}

@@ -1,0 +1,1351 @@
+{
+  "anthropic/fable-5.2:high": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/fable-5.2:low": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/fable-5.2:max": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/fable-5.2:medium": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/fable-5.2:xhigh": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/haiku-4.5": {
+    "input_cost_per_m": 1.0,
+    "cache_write_5m_cost_per_m": 1.25,
+    "cache_write_1h_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 5.0
+  },
+  "anthropic/haiku-5.5:high": {
+    "input_cost_per_m": 0.1,
+    "cache_write_5m_cost_per_m": 0.125,
+    "cache_write_1h_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.01,
+    "output_cost_per_m": 0.5,
+    "long_prompt": {
+      "threshold_tokens": 100000,
+      "input_cost_per_m": 0.5,
+      "cache_write_5m_cost_per_m": 0.625,
+      "cache_write_1h_cost_per_m": 1.0,
+      "cached_input_cost_per_m": 0.05,
+      "output_cost_per_m": 2.5
+    }
+  },
+  "anthropic/haiku-5.5:low": {
+    "input_cost_per_m": 0.1,
+    "cache_write_5m_cost_per_m": 0.125,
+    "cache_write_1h_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.01,
+    "output_cost_per_m": 0.5,
+    "long_prompt": {
+      "threshold_tokens": 100000,
+      "input_cost_per_m": 0.5,
+      "cache_write_5m_cost_per_m": 0.625,
+      "cache_write_1h_cost_per_m": 1.0,
+      "cached_input_cost_per_m": 0.05,
+      "output_cost_per_m": 2.5
+    }
+  },
+  "anthropic/haiku-5.5:max": {
+    "input_cost_per_m": 0.1,
+    "cache_write_5m_cost_per_m": 0.125,
+    "cache_write_1h_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.01,
+    "output_cost_per_m": 0.5,
+    "long_prompt": {
+      "threshold_tokens": 100000,
+      "input_cost_per_m": 0.5,
+      "cache_write_5m_cost_per_m": 0.625,
+      "cache_write_1h_cost_per_m": 1.0,
+      "cached_input_cost_per_m": 0.05,
+      "output_cost_per_m": 2.5
+    }
+  },
+  "anthropic/haiku-5.5:medium": {
+    "input_cost_per_m": 0.1,
+    "cache_write_5m_cost_per_m": 0.125,
+    "cache_write_1h_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.01,
+    "output_cost_per_m": 0.5,
+    "long_prompt": {
+      "threshold_tokens": 100000,
+      "input_cost_per_m": 0.5,
+      "cache_write_5m_cost_per_m": 0.625,
+      "cache_write_1h_cost_per_m": 1.0,
+      "cached_input_cost_per_m": 0.05,
+      "output_cost_per_m": 2.5
+    }
+  },
+  "anthropic/haiku-5.5:xhigh": {
+    "input_cost_per_m": 0.1,
+    "cache_write_5m_cost_per_m": 0.125,
+    "cache_write_1h_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.01,
+    "output_cost_per_m": 0.5,
+    "long_prompt": {
+      "threshold_tokens": 100000,
+      "input_cost_per_m": 0.5,
+      "cache_write_5m_cost_per_m": 0.625,
+      "cache_write_1h_cost_per_m": 1.0,
+      "cached_input_cost_per_m": 0.05,
+      "output_cost_per_m": 2.5
+    }
+  },
+  "anthropic/mythos-5.2:high": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/mythos-5.2:low": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/mythos-5.2:max": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/mythos-5.2:medium": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/mythos-5.2:xhigh": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 10.0,
+    "cache_write_1h_cost_per_m": 16.0,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing?v=20261011"
+  },
+  "anthropic/opus-5.5:high": {
+    "source": "https://www.anthropic.com/pricing",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5.5:low": {
+    "source": "https://www.anthropic.com/pricing",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5.5:max": {
+    "source": "https://www.anthropic.com/pricing",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5.5:medium": {
+    "source": "https://www.anthropic.com/pricing",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5.5:xhigh": {
+    "source": "https://www.anthropic.com/pricing",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5:high": {
+    "input_cost_per_m": 5.0,
+    "cache_write_5m_cost_per_m": 6.25,
+    "cache_write_1h_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5:low": {
+    "input_cost_per_m": 5.0,
+    "cache_write_5m_cost_per_m": 6.25,
+    "cache_write_1h_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5:max": {
+    "input_cost_per_m": 5.0,
+    "cache_write_5m_cost_per_m": 6.25,
+    "cache_write_1h_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5:medium": {
+    "input_cost_per_m": 5.0,
+    "cache_write_5m_cost_per_m": 6.25,
+    "cache_write_1h_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/opus-5:xhigh": {
+    "input_cost_per_m": 5.0,
+    "cache_write_5m_cost_per_m": 6.25,
+    "cache_write_1h_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 25.0
+  },
+  "anthropic/sonnet-5.5:high": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5.5:low": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5.5:max": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5.5:medium": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5.5:xhigh": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5:high": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.2,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5:low": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.2,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5:max": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.2,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5:medium": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.2,
+    "output_cost_per_m": 10.0
+  },
+  "anthropic/sonnet-5:xhigh": {
+    "input_cost_per_m": 2.0,
+    "cache_write_5m_cost_per_m": 2.5,
+    "cache_write_1h_cost_per_m": 4.0,
+    "cached_input_cost_per_m": 0.2,
+    "output_cost_per_m": 10.0
+  },
+  "baseten/deepseek-ai/DeepSeek-V4-Flash-0731:max": {
+    "input_cost_per_m": 0.13,
+    "cached_input_cost_per_m": 0.028,
+    "output_cost_per_m": 0.26
+  },
+  "baseten/deepseek-ai/DeepSeek-V4.1-Flash:max": {
+    "input_cost_per_m": 0.3,
+    "cached_input_cost_per_m": 0.03,
+    "output_cost_per_m": 1.2
+  },
+  "baseten/zai-org/GLM-5.2:xhigh": {
+    "input_cost_per_m": 1.4,
+    "cached_input_cost_per_m": 0.14,
+    "output_cost_per_m": 4.4
+  },
+  "baseten/zai-org/GLM-5.3-Flash:max": {
+    "input_cost_per_m": 0.15,
+    "cached_input_cost_per_m": 0.03,
+    "output_cost_per_m": 0.5
+  },
+  "baseten/zai-org/GLM-5.3:max": {
+    "input_cost_per_m": 1.4,
+    "cached_input_cost_per_m": 0.14,
+    "output_cost_per_m": 4.4
+  },
+  "codex/gpt-5.4-mini:high": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "codex/gpt-5.4-mini:low": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "codex/gpt-5.4-mini:medium": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "codex/gpt-5.4-mini:xhigh": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "codex/gpt-5.4:high": {
+    "input_cost_per_m": 2.5,
+    "cached_input_cost_per_m": 0.25,
+    "output_cost_per_m": 15.0
+  },
+  "codex/gpt-5.4:low": {
+    "input_cost_per_m": 2.5,
+    "cached_input_cost_per_m": 0.25,
+    "output_cost_per_m": 15.0
+  },
+  "codex/gpt-5.4:medium": {
+    "input_cost_per_m": 2.5,
+    "cached_input_cost_per_m": 0.25,
+    "output_cost_per_m": 15.0
+  },
+  "codex/gpt-5.4:xhigh": {
+    "input_cost_per_m": 2.5,
+    "cached_input_cost_per_m": 0.25,
+    "output_cost_per_m": 15.0
+  },
+  "codex/gpt-5.5:high": {
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 30.0
+  },
+  "codex/gpt-5.5:low": {
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 30.0
+  },
+  "codex/gpt-5.5:medium": {
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 30.0
+  },
+  "codex/gpt-5.5:xhigh": {
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 30.0
+  },
+  "deepseek/deepseek-v4-flash": {
+    "input_cost_per_m": 0.09,
+    "output_cost_per_m": 0.18
+  },
+  "deepseek/deepseek-v4-flash-0731:high": {
+    "input_cost_per_m": 0.14,
+    "cached_input_cost_per_m": 0.028,
+    "output_cost_per_m": 0.28
+  },
+  "deepseek/deepseek-v4-flash-0731:low": {
+    "input_cost_per_m": 0.14,
+    "cached_input_cost_per_m": 0.028,
+    "output_cost_per_m": 0.28
+  },
+  "deepseek/deepseek-v4-flash-0731:max": {
+    "input_cost_per_m": 0.14,
+    "cached_input_cost_per_m": 0.028,
+    "output_cost_per_m": 0.28
+  },
+  "deepseek/deepseek-v4-pro": {
+    "input_cost_per_m": 0.435,
+    "output_cost_per_m": 0.87
+  },
+  "deepseek/deepseek-v4-pro-0813:high": {
+    "input_cost_per_m": 0.435,
+    "cached_input_cost_per_m": 0.003625,
+    "output_cost_per_m": 0.87
+  },
+  "deepseek/deepseek-v4-pro-0813:low": {
+    "input_cost_per_m": 0.435,
+    "cached_input_cost_per_m": 0.003625,
+    "output_cost_per_m": 0.87
+  },
+  "deepseek/deepseek-v4-pro-0813:max": {
+    "input_cost_per_m": 0.435,
+    "cached_input_cost_per_m": 0.003625,
+    "output_cost_per_m": 0.87
+  },
+  "deepseek/deepseek-v4.1-flash-1017:high": {
+    "input_cost_per_m": 0.3,
+    "cached_input_cost_per_m": 0.007,
+    "output_cost_per_m": 1.2,
+    "pricing_source": "https://www.baseten.co/library/deepseek-v41-flash-1017/"
+  },
+  "deepseek/deepseek-v4.1-flash-1017:low": {
+    "input_cost_per_m": 0.3,
+    "cached_input_cost_per_m": 0.007,
+    "output_cost_per_m": 1.2,
+    "pricing_source": "https://www.baseten.co/library/deepseek-v41-flash-1017/"
+  },
+  "deepseek/deepseek-v4.1-flash-1017:max": {
+    "input_cost_per_m": 0.3,
+    "cached_input_cost_per_m": 0.007,
+    "output_cost_per_m": 1.2,
+    "pricing_source": "https://www.baseten.co/library/deepseek-v41-flash-1017/"
+  },
+  "deepseek/deepseek-v4.1-flash:high": {
+    "input_cost_per_m": 0.15,
+    "cached_input_cost_per_m": 0.003,
+    "output_cost_per_m": 0.6
+  },
+  "deepseek/deepseek-v4.1-flash:low": {
+    "input_cost_per_m": 0.15,
+    "cached_input_cost_per_m": 0.003,
+    "output_cost_per_m": 0.6
+  },
+  "deepseek/deepseek-v4.1-flash:max": {
+    "input_cost_per_m": 0.15,
+    "cached_input_cost_per_m": 0.003,
+    "output_cost_per_m": 0.6
+  },
+  "google/gemini-2.5-flash": {
+    "input_cost_per_m": 0.3,
+    "output_cost_per_m": 2.5
+  },
+  "google/gemini-2.5-flash-lite": {
+    "input_cost_per_m": 0.1,
+    "output_cost_per_m": 0.4
+  },
+  "google/gemini-2.5-pro": {
+    "input_cost_per_m": 1.25,
+    "output_cost_per_m": 10.0
+  },
+  "google/gemini-3-flash-preview": {
+    "input_cost_per_m": 0.5,
+    "output_cost_per_m": 3.0
+  },
+  "google/gemini-3.1-flash-lite-preview": {
+    "input_cost_per_m": 0.25,
+    "output_cost_per_m": 1.5
+  },
+  "google/gemini-3.1-flash-live-preview": {
+    "input_cost_per_m": 0.75,
+    "output_cost_per_m": 4.5
+  },
+  "google/gemini-3.1-pro-preview": {
+    "input_cost_per_m": 2.0,
+    "output_cost_per_m": 12.0
+  },
+  "google/gemini-3.5-flash": {
+    "input_cost_per_m": 1.5,
+    "output_cost_per_m": 9.0
+  },
+  "google/gemini-4-argon:high": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "pricing_note": "Google Gemini API Standard introductory rates through 2026-11-30; gateway billing may differ."
+  },
+  "google/gemini-4-argon:low": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "pricing_note": "Google Gemini API Standard introductory rates through 2026-11-30; gateway billing may differ."
+  },
+  "google/gemini-4-argon:medium": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "pricing_note": "Google Gemini API Standard introductory rates through 2026-11-30; gateway billing may differ."
+  },
+  "google/gemini-4-carbon:high": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing",
+    "pricing_note": "Google Cloud Standard global introductory rates through 2026-11-30. Gateway billing may differ."
+  },
+  "google/gemini-4-carbon:low": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing",
+    "pricing_note": "Google Cloud Standard global introductory rates through 2026-11-30. Gateway billing may differ."
+  },
+  "google/gemini-4-carbon:max": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing",
+    "pricing_note": "Google Cloud Standard global introductory rates through 2026-11-30. Gateway billing may differ."
+  },
+  "google/gemini-4-carbon:medium": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing",
+    "pricing_note": "Google Cloud Standard global introductory rates through 2026-11-30. Gateway billing may differ."
+  },
+  "google/gemini-4-hydrogen:high": {
+    "input_cost_per_m": 1.5,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 7.5,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing"
+  },
+  "google/gemini-4-hydrogen:low": {
+    "input_cost_per_m": 1.5,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 7.5,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing"
+  },
+  "google/gemini-4-hydrogen:max": {
+    "input_cost_per_m": 1.5,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 7.5,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing"
+  },
+  "google/gemini-4-hydrogen:medium": {
+    "input_cost_per_m": 1.5,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 7.5,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing"
+  },
+  "google/gemini-4-hydrogen:xhigh": {
+    "input_cost_per_m": 1.5,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 7.5,
+    "pricing_source": "https://cloud.google.com/model-garden/pricing"
+  },
+  "meta/muse-spark-1.1:high": {
+    "input_cost_per_m": 1.25,
+    "cached_input_cost_per_m": 0.15,
+    "output_cost_per_m": 4.25
+  },
+  "meta/muse-spark-1.1:low": {
+    "input_cost_per_m": 1.25,
+    "cached_input_cost_per_m": 0.15,
+    "output_cost_per_m": 4.25
+  },
+  "meta/muse-spark-1.1:medium": {
+    "input_cost_per_m": 1.25,
+    "cached_input_cost_per_m": 0.15,
+    "output_cost_per_m": 4.25
+  },
+  "meta/muse-spark-1.1:minimal": {
+    "input_cost_per_m": 1.25,
+    "cached_input_cost_per_m": 0.15,
+    "output_cost_per_m": 4.25
+  },
+  "meta/muse-spark-1.1:xhigh": {
+    "input_cost_per_m": 1.25,
+    "cached_input_cost_per_m": 0.15,
+    "output_cost_per_m": 4.25
+  },
+  "openai/gpt-5-mini:high": {
+    "input_cost_per_m": 0.25,
+    "output_cost_per_m": 2.0
+  },
+  "openai/gpt-5-mini:low": {
+    "input_cost_per_m": 0.25,
+    "output_cost_per_m": 2.0
+  },
+  "openai/gpt-5-mini:medium": {
+    "input_cost_per_m": 0.25,
+    "output_cost_per_m": 2.0
+  },
+  "openai/gpt-5-mini:minimal": {
+    "input_cost_per_m": 0.25,
+    "output_cost_per_m": 2.0
+  },
+  "openai/gpt-5.4-mini:high": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "openai/gpt-5.4-mini:low": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "openai/gpt-5.4-mini:medium": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "openai/gpt-5.4-mini:none": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "openai/gpt-5.4-mini:xhigh": {
+    "input_cost_per_m": 0.75,
+    "cached_input_cost_per_m": 0.075,
+    "output_cost_per_m": 4.5
+  },
+  "openai/gpt-5.4-nano:high": {
+    "input_cost_per_m": 0.2,
+    "output_cost_per_m": 1.25
+  },
+  "openai/gpt-5.4-nano:low": {
+    "input_cost_per_m": 0.2,
+    "output_cost_per_m": 1.25
+  },
+  "openai/gpt-5.4-nano:medium": {
+    "input_cost_per_m": 0.2,
+    "output_cost_per_m": 1.25
+  },
+  "openai/gpt-5.4-nano:none": {
+    "input_cost_per_m": 0.2,
+    "output_cost_per_m": 1.25
+  },
+  "openai/gpt-5.4-nano:xhigh": {
+    "input_cost_per_m": 0.2,
+    "output_cost_per_m": 1.25
+  },
+  "openai/gpt-5.5": {
+    "input_cost_per_m": 5.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 30.0
+  },
+  "openai/gpt-5.6-luna:high": {
+    "input_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.02,
+    "cache_write_5m_cost_per_m": 0.25,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 1.2
+  },
+  "openai/gpt-5.6-luna:low": {
+    "input_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.02,
+    "cache_write_5m_cost_per_m": 0.25,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 1.2
+  },
+  "openai/gpt-5.6-luna:max": {
+    "input_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.02,
+    "cache_write_5m_cost_per_m": 0.25,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 1.2
+  },
+  "openai/gpt-5.6-luna:medium": {
+    "input_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.02,
+    "cache_write_5m_cost_per_m": 0.25,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 1.2
+  },
+  "openai/gpt-5.6-luna:xhigh": {
+    "input_cost_per_m": 0.2,
+    "cached_input_cost_per_m": 0.02,
+    "cache_write_5m_cost_per_m": 0.25,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 1.2
+  },
+  "openai/gpt-5.6-sol:high": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-5.6-sol:low": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-5.6-sol:max": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-5.6-sol:medium": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-5.6-sol:xhigh": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-5.6-terra:high": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 12.0
+  },
+  "openai/gpt-5.6-terra:low": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 12.0
+  },
+  "openai/gpt-5.6-terra:max": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 12.0
+  },
+  "openai/gpt-5.6-terra:medium": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 12.0
+  },
+  "openai/gpt-5.6-terra:xhigh": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 12.0
+  },
+  "openai/gpt-6-astra": {
+    "input_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 1.0,
+    "cache_write_5m_cost_per_m": 12.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 50.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-astra:high": {
+    "input_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 1.0,
+    "cache_write_5m_cost_per_m": 12.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 50.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-astra:low": {
+    "input_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 1.0,
+    "cache_write_5m_cost_per_m": 12.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 50.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-astra:max": {
+    "input_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 1.0,
+    "cache_write_5m_cost_per_m": 12.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 50.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-astra:medium": {
+    "input_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 1.0,
+    "cache_write_5m_cost_per_m": 12.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 50.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-astra:xhigh": {
+    "input_cost_per_m": 10.0,
+    "cached_input_cost_per_m": 1.0,
+    "cache_write_5m_cost_per_m": 12.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 50.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-luna": {
+    "input_cost_per_m": 0.1,
+    "cached_input_cost_per_m": 0.01,
+    "cache_write_5m_cost_per_m": 0.125,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 0.5,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-luna:high": {
+    "input_cost_per_m": 0.1,
+    "cached_input_cost_per_m": 0.01,
+    "cache_write_5m_cost_per_m": 0.125,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 0.5,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-luna:low": {
+    "input_cost_per_m": 0.1,
+    "cached_input_cost_per_m": 0.01,
+    "cache_write_5m_cost_per_m": 0.125,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 0.5,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-luna:max": {
+    "input_cost_per_m": 0.1,
+    "cached_input_cost_per_m": 0.01,
+    "cache_write_5m_cost_per_m": 0.125,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 0.5,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-luna:medium": {
+    "input_cost_per_m": 0.1,
+    "cached_input_cost_per_m": 0.01,
+    "cache_write_5m_cost_per_m": 0.125,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 0.5,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-luna:none": {
+    "input_cost_per_m": 0.1,
+    "cached_input_cost_per_m": 0.01,
+    "cache_write_5m_cost_per_m": 0.125,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 0.5,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-luna:xhigh": {
+    "input_cost_per_m": 0.1,
+    "cached_input_cost_per_m": 0.01,
+    "cache_write_5m_cost_per_m": 0.125,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 0.5,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-sol": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-sol:high": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-sol:low": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-sol:max": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-sol:medium": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-sol:none": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6-sol:xhigh": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.2,
+    "cache_write_5m_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.1-sol:high": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing",
+    "assumed_pricing_from": "openai/gpt-5.6-sol:high"
+  },
+  "openai/gpt-6.1-sol:low": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing",
+    "assumed_pricing_from": "openai/gpt-5.6-sol:low"
+  },
+  "openai/gpt-6.1-sol:max": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing",
+    "assumed_pricing_from": "openai/gpt-5.6-sol:max"
+  },
+  "openai/gpt-6.1-sol:medium": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing",
+    "assumed_pricing_from": "openai/gpt-5.6-sol:medium"
+  },
+  "openai/gpt-6.1-sol:none": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing",
+    "assumed_pricing_from": "openai/gpt-5.6-sol:low"
+  },
+  "openai/gpt-6.1-sol:xhigh": {
+    "input_cost_per_m": 4.0,
+    "cache_write_5m_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 20.0,
+    "cached_input_cost_per_m": 0.4,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing",
+    "assumed_pricing_from": "openai/gpt-5.6-sol:xhigh"
+  },
+  "openai/gpt-6.1-terra:high": {
+    "input_cost_per_m": 1.0,
+    "cached_input_cost_per_m": 0.05,
+    "cache_write_30m_cost_per_m": 1.25,
+    "cache_write_12h_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 5.0,
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+  },
+  "openai/gpt-6.1-terra:low": {
+    "input_cost_per_m": 1.0,
+    "cached_input_cost_per_m": 0.05,
+    "cache_write_30m_cost_per_m": 1.25,
+    "cache_write_12h_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 5.0,
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+  },
+  "openai/gpt-6.1-terra:max": {
+    "input_cost_per_m": 1.0,
+    "cached_input_cost_per_m": 0.05,
+    "cache_write_30m_cost_per_m": 1.25,
+    "cache_write_12h_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 5.0,
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+  },
+  "openai/gpt-6.1-terra:medium": {
+    "input_cost_per_m": 1.0,
+    "cached_input_cost_per_m": 0.05,
+    "cache_write_30m_cost_per_m": 1.25,
+    "cache_write_12h_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 5.0,
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+  },
+  "openai/gpt-6.1-terra:none": {
+    "input_cost_per_m": 1.0,
+    "cached_input_cost_per_m": 0.05,
+    "cache_write_30m_cost_per_m": 1.25,
+    "cache_write_12h_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 5.0,
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+  },
+  "openai/gpt-6.1-terra:xhigh": {
+    "input_cost_per_m": 1.0,
+    "cached_input_cost_per_m": 0.05,
+    "cache_write_30m_cost_per_m": 1.25,
+    "cache_write_12h_cost_per_m": 2.5,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 5.0,
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+  },
+  "openai/gpt-6.2-astra:high": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.4,
+    "cache_write_30m_cost_per_m": 10.0,
+    "cache_write_12h_cost_per_m": 20.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-astra:low": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.4,
+    "cache_write_30m_cost_per_m": 10.0,
+    "cache_write_12h_cost_per_m": 20.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-astra:max": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.4,
+    "cache_write_30m_cost_per_m": 10.0,
+    "cache_write_12h_cost_per_m": 20.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-astra:medium": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.4,
+    "cache_write_30m_cost_per_m": 10.0,
+    "cache_write_12h_cost_per_m": 20.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-astra:xhigh": {
+    "input_cost_per_m": 8.0,
+    "cached_input_cost_per_m": 0.4,
+    "cache_write_30m_cost_per_m": 10.0,
+    "cache_write_12h_cost_per_m": 20.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 40.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-sol:high": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "cache_write_30m_cost_per_m": 2.5,
+    "cache_write_12h_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-sol:low": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "cache_write_30m_cost_per_m": 2.5,
+    "cache_write_12h_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-sol:max": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "cache_write_30m_cost_per_m": 2.5,
+    "cache_write_12h_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-sol:medium": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "cache_write_30m_cost_per_m": 2.5,
+    "cache_write_12h_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "openai/gpt-6.2-sol:xhigh": {
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.1,
+    "cache_write_30m_cost_per_m": 2.5,
+    "cache_write_12h_cost_per_m": 5.0,
+    "uncached_input_writes_to_cache": true,
+    "output_cost_per_m": 10.0,
+    "pricing_source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "xai/grok-4.5": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.5:high": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.5:low": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.5:max": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.5:medium": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.5:minimal": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.5:xhigh": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.6": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.6:high": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.6:low": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.6:medium": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.6:xhigh": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.7": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.7:high": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.7:low": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.7:medium": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  },
+  "xai/grok-4.7:xhigh": {
+    "source": "https://docs.x.ai/docs/models",
+    "unit": "USD per 1M tokens",
+    "input_cost_per_m": 2.0,
+    "cached_input_cost_per_m": 0.5,
+    "output_cost_per_m": 6.0,
+    "long_prompt": {
+      "threshold_tokens": 199999,
+      "input_cost_per_m": 4.0,
+      "cached_input_cost_per_m": 1.0,
+      "output_cost_per_m": 12.0
+    }
+  }
+}

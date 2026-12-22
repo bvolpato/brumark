@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+autoresearch/
+.env.local
+
+# Results
+/benchmark_results/
+/reports/
+/.db_snapshot/
+/.brumark/
+/results/
+/logs/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+frontend/dist/
+
+# Temp / Debug Files
+metadata_out.json
+reevaluate_output.txt
+universally_failed.txt
+.playwright-mcp/

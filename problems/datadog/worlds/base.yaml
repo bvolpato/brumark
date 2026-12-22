@@ -1,0 +1,13 @@
+version: 2
+generation:
+  profile: operations_v1
+  seed: 20260602
+  scale:
+    services: 28
+    metric_services: 12
+    resources_per_service: 8
+    pods_per_service: 7
+    logs_per_service: 16
+    spans_per_service: 20
+    hosts_per_service: 3
+    metric_points: 10
